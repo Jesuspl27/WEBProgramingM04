@@ -1,0 +1,4 @@
+.card { border: 1px solid #ccc; border-radius: 8px; padding: 12px; width: 180px; text-align: center }
+.card img { width: 100%; border-radius: 4px }
+.destacado { border-color: gold; background: #fffbe6 }
+.compacto { width: 120px; font-size: 0.8em }
